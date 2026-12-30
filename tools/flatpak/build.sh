@@ -38,6 +38,7 @@ sdk=org.gnome.Sdk/$arch/$runtime
 EOF
 
 # StatusNotifierWatcher shows the tray icon; secrets stores the token in the system keyring.
+# pulseaudio is the microphone for dictating in Quick Add.
 flatpak build-finish "$app" \
   --command="$id" \
   --env=FONTCONFIG_FILE=/app/etc/fonts.conf \
@@ -45,6 +46,7 @@ flatpak build-finish "$app" \
   --share=ipc \
   --socket=wayland \
   --socket=fallback-x11 \
+  --socket=pulseaudio \
   --device=dri \
   --talk-name=org.kde.StatusNotifierWatcher \
   --talk-name=org.freedesktop.secrets
