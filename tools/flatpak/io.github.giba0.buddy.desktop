@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Buddy for OpenTodo
+Exec=io.github.giba0.buddy
+Icon=io.github.giba0.buddy
+Terminal=false
+Categories=Office;ProjectManagement;
